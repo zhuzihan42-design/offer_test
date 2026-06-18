@@ -1,0 +1,78 @@
+/* base.css — 重置 + 字体 + 配色变量 + 全局基础 */
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  /* 主色：奶黄 + 粉橘 + 薄荷 + 雾蓝 */
+  --bg: #fef6e4;
+  --bg-grid-1: #fdecc8;
+  --bg-grid-2: #fff9e8;
+  --bg-card: #ffffff;
+  --bg-soft: #fff3df;
+  --primary: #ff8a5b;        /* 粉橘 */
+  --primary-deep: #e2643a;
+  --secondary: #8bd3dd;      /* 薄荷 */
+  --secondary-deep: #4ea9b6;
+  --accent: #f3d2c1;         /* 奶黄 */
+  --danger: #f25c54;         /* 警示红 */
+  --good: #70c1b3;           /* 正向绿 */
+  --warn: #ffd166;           /* 警示黄 */
+  --purple: #b8a4ff;         /* 紫罗兰 */
+  --pink: #ffadc6;           /* 樱粉 */
+  --text: #2b1e4a;           /* 主文字 */
+  --text-soft: #6f5f99;
+  --shadow: #2b1e4a;         /* 像素阴影色 */
+
+  /* 字体 */
+  --font-pixel-cn: 'ZCOOL KuaiLe', 'Press Start 2P', system-ui, sans-serif;
+  --font-pixel-en: 'DotGothic16', 'Press Start 2P', monospace;
+  --font-pixel-game: 'Press Start 2P', 'DotGothic16', monospace;
+
+  /* 像素边框 */
+  --bw: 4px;
+  --shadow-offset: 6px;
+}
+
+html, body {
+  height: 100%;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-pixel-cn);
+  -webkit-font-smoothing: none;
+  font-smooth: never;
+  image-rendering: pixelated;
+  overflow-x: hidden;
+}
+
+body {
+  background:
+    radial-gradient(circle at 12% 8%, #ffe9c2 0, transparent 30%),
+    radial-gradient(circle at 88% 12%, #d6f1f5 0, transparent 32%),
+    radial-gradient(circle at 50% 95%, #ffd9e0 0, transparent 35%),
+    var(--bg);
+  min-height: 100vh;
+}
+
+button, input, textarea {
+  font-family: inherit;
+  color: inherit;
+}
+
+button { cursor: pointer; }
+
+a { color: var(--secondary-deep); }
+
+/* 像素背景小点阵 */
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+  background-image:
+    radial-gradient(circle, rgba(43, 30, 74, 0.08) 1.5px, transparent 1.6px);
+  background-size: 18px 18px;
+  background-position: 0 0;
+  opacity: .6;
+  mix-blend-mode: multiply;
+}

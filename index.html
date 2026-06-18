@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>测测你能拿到几个Offer？</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&family=DotGothic16&family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/base.css?v=20260618h" />
+  <link rel="stylesheet" href="./css/layout.css?v=20260618h" />
+  <link rel="stylesheet" href="./css/components.css?v=20260619i" />
+  <link rel="stylesheet" href="./css/animations.css?v=20260618h" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- 进度条 -->
+    <header class="topbar" id="topbar">
+      <div class="progress-track">
+        <div class="progress-step" data-step="campus"><span>① 校园</span></div>
+        <div class="progress-step" data-step="apply"><span>② 海投</span></div>
+        <div class="progress-step" data-step="interview"><span>③ 面试</span></div>
+        <div class="progress-step" data-step="settle"><span>④ HR</span></div>
+        <div class="progress-step" data-step="ending"><span>⑤ 结局</span></div>
+      </div>
+    </header>
+
+    <!-- 主舞台 -->
+    <main class="stage" id="stage"></main>
+
+    <!-- 底部数值条（部分阶段显示） -->
+    <footer class="statusbar" id="statusbar"></footer>
+  </div>
+
+  <!-- 浮动反馈层 -->
+  <div id="toast-layer" class="toast-layer"></div>
+
+  <script src="./js/core/random.js?v=20260618c"></script>
+  <script src="./js/core/state.js?v=20260618c"></script>
+  <script src="./js/core/renderer.js?v=20260618s"></script>
+  <script src="./js/data/campus.js?v=20260619h"></script>
+  <script src="./js/data/interviewers.js?v=20260618s"></script>
+  <script src="./js/data/endings.js?v=20260619j"></script>
+  <script src="./js/stages/title.js?v=20260619f"></script>
+  <script src="./js/stages/campus.js?v=20260619c"></script>
+  <script src="./js/stages/apply.js?v=20260618o"></script>
+  <script src="./js/stages/interview.js?v=20260619i"></script>
+  <script src="./js/stages/settle.js?v=20260619e"></script>
+  <script src="./js/stages/ending.js?v=20260619k"></script>
+  <script src="./js/main.js?v=20260618c"></script>
+</body>
+</html>

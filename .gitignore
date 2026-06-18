@@ -1,0 +1,38 @@
+# 依赖
+node_modules/
+.pnp
+.pnp.js
+
+# 测试
+coverage/
+*.log
+npm-debug.log*
+
+# 编辑器 / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# 环境变量
+.env
+.env.local
+.env.*.local
+
+# 构建产物
+dist/
+build/
+.next/
+.vercel/
+
+# 临时
+*.tmp
+*.bak
+*.swp
+.cache/
+
+# 本地调试
+.DS_Store
+
+# 解压副本
+offer-game/
